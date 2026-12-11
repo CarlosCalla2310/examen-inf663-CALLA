@@ -6,4 +6,6 @@ Estudiantes registrados
 
 1. juan perez
 2. maria perez
-3. rene arancibia
+3. rene Arancibia
+4. alex rodriguez
+5. mauricio nina
